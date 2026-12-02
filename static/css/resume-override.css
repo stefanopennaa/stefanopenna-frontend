@@ -572,7 +572,7 @@ footer p {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 767.98px) {
   h1 {
     font-size: clamp(3rem, 16vw, 4rem);
     line-height: 0.95;
@@ -805,4 +805,110 @@ footer p {
     width: 150px;
     margin-right: 0 !important;
   }
+}
+/* Above the fold: on desktop the hero fills the first screen on its own, so automatic
+   screenshots (e.g. Gravatar link previews) show only the hero, not half-cut certifications. */
+@media (min-width: 992px) and (min-height: 640px) {
+  #about > .my-auto {
+    margin-top: 0 !important;
+  }
+
+  #about .hero-fold {
+    display: flex;
+    align-items: center;
+    min-height: calc(100vh - 6rem);
+  }
+
+  #about .hero-fold > .hero-panel {
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  #about .about-sections {
+    padding-top: 3rem;
+  }
+}
+
+/* Certification cards share .list-social-icons, so the 4px touch-target margin from
+   tweaks.css shifted the linked badges sideways. They are already large tap targets. */
+.certification-list a.certification-badge {
+  margin: 0;
+}
+
+@media (max-width: 575.98px) {
+  /* CV / Europass: keep each label on one line and the two halves the same size. */
+  .hero-actions .btn-group {
+    display: flex;
+    width: 100%;
+  }
+
+  .hero-actions .btn-group .btn {
+    flex: 1 1 0;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    white-space: nowrap;
+  }
+
+  /* Social icons: one row, spread across the panel width. */
+  .hero-panel .list-social-icons {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    max-width: 18rem;
+  }
+
+  .hero-panel .list-social-icons .list-inline-item {
+    margin: 0;
+  }
+
+  .hero-panel .list-social-icons a {
+    margin: 0;
+  }
+
+  /* The intro story sits inside the hero panel: drop the nested card frame so the
+     text gets the full width, and separate it with a rule instead. */
+  .hero-aside .profile-card {
+    background: transparent;
+    border: 0;
+    border-top: 1px solid var(--border-soft);
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .hero-aside .profile-card-body {
+    padding: 1.25rem 0 0;
+  }
+
+  /* Certifications: two per row instead of a long single column. */
+  .certification-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .certification-list .list-inline-item {
+    margin-bottom: 0;
+  }
+
+  .certification-badge {
+    height: 100%;
+    padding: 0.6rem;
+  }
+}
+
+@media (max-width: 359.98px) {
+  /* Very narrow phones (e.g. 320px): shrink CV buttons and social icons so they still fit. */
+  .hero-actions .btn-group .btn {
+    font-size: 1rem;
+    padding-left: 0.35rem;
+    padding-right: 0.35rem;
+  }
+
+  .hero-panel .list-social-icons .fa-stack.fa-lg {
+    font-size: 1.2em;
+  }
+}
+
+/* Same height for every certification card in a row, whatever the title length. */
+.certification-list .certification-badge {
+  height: 100%;
 }
