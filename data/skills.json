@@ -74,7 +74,7 @@
         "devicon": "sqlite"
       },
       {
-        "name": "Spark",
+        "name": "Apache Spark",
         "devicon": "apachespark"
       },
       {
@@ -139,6 +139,10 @@
       {
         "name": "GitHub",
         "devicon": "github"
+      },
+      {
+        "name": "GitLab",
+        "devicon": "gitlab"
       },
       {
         "name": "GitHub Actions",
