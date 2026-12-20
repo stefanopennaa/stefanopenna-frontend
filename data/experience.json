@@ -3,7 +3,7 @@
     "role": "Tesista",
     "company": "Politecnico di Torino · Smartotum",
     "location": "Torino, Piemonte, Italia · Ibrido",
-    "summary": "Tesi sperimentale al Politecnico di Torino, in collaborazione con Smartotum. Progetto e sviluppo di PICON, una piattaforma per comunità energetiche che riunisce abitazioni reali e un laboratorio di abitazioni virtuali con carichi, fotovoltaico e batteria. I dati arrivano da Home Assistant via MQTT a un nodo centrale (TimescaleDB, Grafana), con previsioni di consumi e produzione fotovoltaica, dashboard per residenti e gestore e test automatici end-to-end.",
+    "summary": "Tesi sperimentale al Politecnico di Torino, in collaborazione con Smartotum. Progetto e sviluppo di PICON (Piattaforma Integrata di Controllo Energetico), il software di una comunità energetica. Ogni abitazione, reale o simulata in laboratorio, invia consumi e produzione fotovoltaica via MQTT a un Nodo Centrale (TimescaleDB, Grafana, Prometheus), che calcola gli indicatori della comunità, come autosufficienza ed energia condivisa, prevede consumi e produzione a partire dai dati meteo e invia avvisi a gestore e residenti. Il Nodo Centrale è in funzione su un server del Politecnico, con pipeline GitLab CI e test end-to-end.",
     "range": "set 2026 - presente"
   },
   {
