@@ -15,7 +15,7 @@ defaultContentLanguage = "it"
 defaultContentLanguageInSubdir = false
 
 [params]
-description = "Ciao! Sono Stefano, ho 24 anni: studio Ingegneria Informatica al Politecnico di Torino e continuo a imparare tra Arduino, cloud-native e Sviluppo Web Full Stack."
+description = "Stefano Penna, laureando magistrale in Ingegneria Informatica al Politecnico di Torino: dati, cloud e sviluppo software. In tesi sviluppa PICON, piattaforma per comunità energetiche."
 address = "Torino, TO"
 email = "stefano@stefanopenna.it"
 workemail = "s343693@studenti.polito.it"
