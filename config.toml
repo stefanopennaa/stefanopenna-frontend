@@ -15,7 +15,7 @@ defaultContentLanguage = "it"
 defaultContentLanguageInSubdir = false
 
 [params]
-description = "Stefano Penna, laureando magistrale in Ingegneria Informatica al Politecnico di Torino, con un background in Ingegneria del Cinema. Nella tesi sviluppa PICON, una piattaforma per comunità energetiche."
+description = "Stefano Penna, laureando magistrale in Ingegneria Informatica al Politecnico di Torino, con un background in Ingegneria del Cinema. Nella tesi, in collaborazione con Smartotum, sviluppa PICON, una piattaforma distribuita per comunità energetiche."
 address = "Torino, TO"
 email = "stefano@stefanopenna.it"
 workemail = "s343693@studenti.polito.it"
